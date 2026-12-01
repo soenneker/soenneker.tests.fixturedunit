@@ -46,6 +46,6 @@
         <PackageReference Include="Soenneker.Extensions.ServiceProvider" Version="11.0.352" />
         <PackageReference Include="Soenneker.Fixtures.Unit" Version="11.0.832" />
         <PackageReference Include="Soenneker.Tests.Unit" Version="11.0.1456" />
-        <PackageReference Include="Soenneker.Utils.BackgroundQueue" Version="11.0.2562" />
+        <PackageReference Include="Soenneker.Utils.BackgroundQueue" Version="11.0.2563" />
     </ItemGroup>
 </Project>
