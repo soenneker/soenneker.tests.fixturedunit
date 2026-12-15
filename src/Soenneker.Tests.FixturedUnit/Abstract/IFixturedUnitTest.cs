@@ -18,7 +18,7 @@ public interface IFixturedUnitTest : IAsyncDisposable
     /// <typeparam name="T">Type of value handled by the Fixtured Unit Test.</typeparam>
     /// <param name="scoped">Whether scoped.</param>
     /// <returns>The resulting value.</returns>
-    T Resolve<T>(bool scoped = false) where T : notnull;
+    T Resolve<T>(bool scoped = false);
 
     /// <summary>
     /// Creates scope for the Fixtured Unit Test.
