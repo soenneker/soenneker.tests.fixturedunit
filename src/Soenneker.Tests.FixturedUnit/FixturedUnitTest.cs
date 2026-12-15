@@ -36,7 +36,7 @@ public abstract class FixturedUnitTest : UnitTest, IFixturedUnitTest
         _backgroundQueue = new Lazy<IBackgroundQueue>(() => Resolve<IBackgroundQueue>(), LazyThreadSafetyMode.ExecutionAndPublication);
     }
 
-    public T Resolve<T>(bool scoped = false)
+    public T Resolve<T>(bool scoped = false) where T : notnull
     {
         if (Fixture.ServiceProvider == null)
             throw new Exception($"ServiceProvider was null trying to resolve service {typeof(T).Name}! Not able to resolve service");
